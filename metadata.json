@@ -1,0 +1,71 @@
+{
+  "siteId": "collaborative-coding-code-review",
+  "generatedAt": "2026-06-12T16:23:58.986312",
+  "categories": [
+    "beginner-collaborative-coding-code-review",
+    "advanced-collaborative-coding-code-review",
+    "tips-collaborative-coding-code-review",
+    "history-collaborative-coding-code-review",
+    "trending-collaborative-coding-code-review",
+    "tutorials-collaborative-coding-code-review"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-collaborative-coding-code-review",
+      "category_name": "Beginner Collaborative Coding Code Review"
+    },
+    {
+      "category_slug": "advanced-collaborative-coding-code-review",
+      "category_name": "Advanced Collaborative Coding Code Review"
+    },
+    {
+      "category_slug": "tips-collaborative-coding-code-review",
+      "category_name": "Collaborative Coding Code Review Tips"
+    },
+    {
+      "category_slug": "history-collaborative-coding-code-review",
+      "category_name": "Collaborative Coding Code Review History"
+    },
+    {
+      "category_slug": "trending-collaborative-coding-code-review",
+      "category_name": "Trending Collaborative Coding Code Review"
+    },
+    {
+      "category_slug": "tutorials-collaborative-coding-code-review",
+      "category_name": "Collaborative Coding Code Review Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "collaborative-coding-code-review",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "name": "Poppins",
+      "family": "'Poppins', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');"
+    },
+    "layout": "minimal",
+    "border_radius": "0px",
+    "box_shadow": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06)",
+    "article_card_style": "minimal",
+    "header_style": "classic",
+    "footer_style": "simple",
+    "modules": [
+      "featured-section",
+      "category-highlights",
+      "recent-comments",
+      "social-links",
+      "newsletter-signup"
+    ],
+    "site_title": "Collaborative Coding Code Review Central",
+    "articles_per_row": 2
+  }
+}
